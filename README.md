@@ -2,9 +2,6 @@
 
 A modern, responsive, and feature-rich Note Taking Application built using the **MERN Stack** (MongoDB, Express, React, Node.js). This application enables users to efficiently manage their notes with a clean and intuitive user interface.
 
-![NoteApp Dashboard](https://github.com/user-attachments/assets/placeholder-image) 
-*(Add a screenshot of your dashboard here)*
-
 ## ✨ Features
 
 -   **User Authentication**: Secure Login and Signup functionality using JWT (JSON Web Tokens).
@@ -92,4 +89,4 @@ We are constantly working to improve NoteApp. Here are some planned features:
 Contributions are welcome! If you have any suggestions or want to improve the code, feel free to submit a Pull Request.
 
 ---
-Developed with ❤️ using the MERN Stack.
+Developed using MERN Stack.
