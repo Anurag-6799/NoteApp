@@ -76,7 +76,6 @@ function Signup() {
 
             {errormsg && <p className="text-red-400 text-xs pb-1">{errormsg}</p>}
 
-            {/* <input type="text" placeholder='Password' className='input-box'/> */}
             <button type='submit' className='btn-primary'>Create new user</button>
 
             <p className='text-sm text-center mt-4 '> Already registered?{" "} <Link to="/login" className='font-medium text-primary underline'>Login</Link></p>

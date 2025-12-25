@@ -63,7 +63,6 @@ function Login() {
 
             {errormsg && <p className="text-red-400 text-xs pb-1">{errormsg}</p>}
 
-            {/* <input type="text" placeholder='Password' className='input-box'/> */}
             <button type='submit' className='btn-primary'>Login</button>
 
             <p className='text-sm text-center mt-4 '> Not registered?{" "} <Link to="/signup" className='font-medium text-primary underline'>Create Your Account</Link></p>

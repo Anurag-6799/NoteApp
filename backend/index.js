@@ -1,9 +1,9 @@
-const app = require("./app");
+const config = require("./config/db.config");
+const mongoose = require("mongoose");
 
-const PORT = process.env.PORT || 8000;
+mongoose.connect(process.env.CONNECTION_STRING)
+    .then(() => console.log("DB connected successfully"));
 
 app.listen(PORT, () => {
-    // console.log("MONGO_URI:", process.env.MONGO_URI);
-
     console.log(`Server running on port ${PORT}`);
 });

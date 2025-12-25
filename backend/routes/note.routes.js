@@ -2,7 +2,6 @@ const express = require("express");
 const router = express.Router();
 const { addNote, getAllNotes, updateNote, deleteNote, searchNotes, updateNotePinned, filterNotes } = require("../controllers/note.controller");
 const { authenticateToken } = require("../middleware/auth.middleware");
-// const { searchNotes, updateNotePinned } = require("../controllers/note.controller");
 
 router.post("/add-note", authenticateToken, addNote);
 router.get("/get-all-notes", authenticateToken, getAllNotes);

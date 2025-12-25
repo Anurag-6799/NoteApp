@@ -94,7 +94,6 @@ function Home() {
   const deleteNote = async (data) => {
     const noteId = data._id
     try {
-      // const noteId=noteData._id
       const response = await axiosInstance.delete("/delete-note/" + noteId);
       if (response.data && !response.data.error) {
         showToastMessage("Note deleted successfully", 'delete')
@@ -202,7 +201,6 @@ function Home() {
       <div className='container mx-auto dark:bg-gray-900'>
         {allNotes.length > 0 ? (<div className='grid grid-cols-3 gap-4 mt-8'>
           {filteredNotes.map((item) => (
-            // console.log(item)
             <NoteCard
               key={item._id}
               title={item.title}
